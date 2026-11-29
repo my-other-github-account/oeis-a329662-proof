@@ -1,0 +1,56 @@
+{
+  "base": "f1471e6feaee88fc438f63f21ab8af20a707357f",
+  "hashes": {
+    "tools/check.sh": "62219ed98f0e0247641baf88bf21b746557592efcfc0602091be46540d04511d",
+    "tools/lint.py": "818fce7a9851c3a7c84dc4ddc5cbfc42216c0735459bdcf3a13be680cc6fdceb",
+    "tools/oma_audit.lean": "a02f308e18dd140361e4a3f32d2f115dea2b9bcc8d699811cf9dcb8da32b506c",
+    "data/catalog.json": "ecb4877fc0a9c2e52f39d7cc76260a4a6370ce9fb2335839422d1422086a357f",
+    "data/extra2.json": "d85c52385b56273779f8a604937baa91146000713cdc61dbe7c27d3895c04a7b",
+    "data/extra3.json.gz": "4e11e7ac496237d2d45725701ddd92ea9cf95a5b8938934182d0796018724a84",
+    "data/extra.json": "e48871bb7f1b00596561f85b02328f17b5991562b57fbbd0fe9cc932d7a56a0a",
+    "data/placeholders.json": "98184f51c141da93a807c219b9a73241229e1c4ef1ec610260dbd4278b18be50"
+  },
+  "statement": "4b829d1c0ddd7cee7d6175ac684a60618c7ba7c32958f6ca953d456213b9ddcf",
+  "statement_pr_head": "44778f592e72811d98c967c6067f13a347bfbae6",
+  "fc": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "lean": "v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "gate": {
+    "accepted": true,
+    "proof_sha256": "fb09a7decdf739a89558960581fc2c82cbf8b2c5477df714116b110c6c3b6e2d",
+    "peak_cgroup_bytes": 1008730112,
+    "verdict": {
+      "file": "proofs/oeis-a329662.lean",
+      "type": "proof",
+      "problem": "oeis-a329662",
+      "ok": true,
+      "kind": "open",
+      "polarity": "proof",
+      "theorem": "OMA.solution",
+      "imports": "OMAStatements.S_oeis_a329662",
+      "errors": [],
+      "target": "type_of% @OMA.S_oeis_a329662.main",
+      "decl": "OMA.S_oeis_a329662.main",
+      "verdict": "accepted",
+      "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+      "log": "'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "s": {
+      "Status": "exited",
+      "Running": false,
+      "Paused": false,
+      "Restarting": false,
+      "OOMKilled": false,
+      "Dead": false,
+      "Pid": 0,
+      "ExitCode": 0,
+      "Error": "",
+      "StartedAt": "2026-11-29T04:31:55.613143055Z",
+      "FinishedAt": "2026-11-29T04:32:06.70290474Z"
+    },
+    "h": 6442450944,
+    "swap": 6442450944,
+    "cpu": "14,15",
+    "image": "sha256:5a88bb2fe327cb4c2944d1b9c644aec4d32954ad08f49c24f3d17e8cd3145667"
+  }
+}
